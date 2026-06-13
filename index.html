@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>OAuth callback</title></head>
+<body>
+  <h2>Authorization received</h2>
+  <p>把下面的 code 复制出来(它也在地址栏里):</p>
+  <pre id="code">(还没有 code)</pre>
+  <script>
+    // 这段只在你自己的浏览器里运行,不向任何地方发送数据
+    const code = new URLSearchParams(location.search).get("code");
+    if (code) document.getElementById("code").textContent = code;
+  </script>
+</body>
+</html>
